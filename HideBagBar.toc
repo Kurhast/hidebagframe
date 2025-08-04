@@ -1,0 +1,16 @@
+## Interface: 100207
+## Title: Hide Bag Bar
+## Notes: Hides the default bag frame.
+## Author: Kurhast
+## Version: 1.1
+## SavedVariables: BagHiderDB
+## OptionalDeps: Ace3 LibStub LibDBIcon-1.0 LibDataBroker-1.1
+
+libs\AceGUI-3.0\AceGUI-3.0.lua
+libs\AceGUI-3.0\widgets\AceGUIWidget-CheckBox.lua
+libs\AceGUI-3.0\widgets\AceGUIWidget-TabGroup.lua
+libs\AceGUI-3.0\widgets\AceGUIWidget-Frame.lua
+libs\LibStub\LibStub.lua
+libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+HideBagBar.lua
